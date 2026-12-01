@@ -55,7 +55,7 @@ of excellence stylistically.
 Set the `AOC_SESSION` environment variable by following the following steps in Chrome
 
 1. Open [AOC online](https://adventofcode.com/) and Log in
-2. Right click > Inspect > Application > Cookies > https://adventofcode.com/
+2. Right click > Inspect > Application > Cookies > <https://adventofcode.com/>
 3. Copy the value of the session cookie to the `AOC_SESSION` environment variable
 
 ## Execution
