@@ -8,7 +8,6 @@ from bidict import bidict
 
 from aoc import *
 
-
 # part 1
 g = gr()
 mx = max(e[0] for e in g)

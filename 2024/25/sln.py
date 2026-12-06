@@ -4,7 +4,6 @@
 
 from aoc import *
 
-
 # part 1
 ks, ls = [], []
 for s in ss:

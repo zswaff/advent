@@ -4,7 +4,6 @@
 
 from aoc import *
 
-
 # part 1
 DS = [(0, 1), (1, 0), (0, -1), (-1, 0)]
 g = gr()

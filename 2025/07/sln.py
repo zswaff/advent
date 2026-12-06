@@ -4,7 +4,6 @@
 
 from aoc import *
 
-
 # part 1
 g = gr()
 h, w = len(ls), len(ls[0])

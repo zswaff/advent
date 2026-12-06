@@ -6,7 +6,6 @@ from itertools import count
 
 from aoc import *
 
-
 # part 1
 grid = gr()
 tot = 0

@@ -4,7 +4,6 @@
 
 from aoc import *
 
-
 # part 1
 g = gr(ls, lambda x: int(x) if x != "." else -1)
 c = 0

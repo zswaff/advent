@@ -4,7 +4,6 @@
 
 from aoc import *
 
-
 DIRS = [(1, 0), (0, 1), (-1, 0), (0, -1)]
 WRAPS = [(1, min), (0, min), (1, max), (0, max)]
 

@@ -4,7 +4,6 @@
 
 from aoc import *
 
-
 g = gr(ls, int)
 mx = max(x for x, _ in g.keys())
 my = max(y for _, y in g.keys())

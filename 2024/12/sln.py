@@ -4,7 +4,6 @@
 
 from aoc import *
 
-
 # part 1
 g = gr()
 rs = {k: i for i, k in enumerate(g.keys())}

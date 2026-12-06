@@ -4,7 +4,6 @@
 
 from aoc import *
 
-
 # part 1
 g = gr(ls, lambda x: x == "@")
 c = 0

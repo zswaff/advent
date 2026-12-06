@@ -4,7 +4,6 @@
 
 from aoc import *
 
-
 k = [e == "#" for e in ss[0][0]]
 h = gr(ss[1], lambda x: x == "#")
 mxx, mxy = max(e[0] for e in h.keys()), max(e[1] for e in h.keys())
