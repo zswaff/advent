@@ -56,14 +56,14 @@ for do_transpose, rotation in product((False, True), range(4)):
         curr = curr.T
     if rotation:
         curr = np.rot90(curr, rotation)
-    x1, y1 = np.asarray(curr == "1").nonzero()
-    dx, dy = x1[0] - 47, y1[0] - 30
-    x2, y2 = np.asarray(curr == "2").nonzero()
-    if x2[0] - 29 != dx or y2[0] - 59 != dy:
+    x1, y1 = np.argwhere(curr == "1")[0]
+    dx, dy = x1 - 47, y1 - 30
+    x2, y2 = np.argwhere(curr == "2")[0]
+    if x2 - 29 != dx or y2 - 59 != dy:
         continue
-    x3, y3 = np.asarray(curr == "3").nonzero()
-    if x3[0] - 56 != dx or y3[0] - 35 != dy:
+    x3, y3 = np.argwhere(curr == "3")[0]
+    if x3 - 56 != dx or y3 - 35 != dy:
         continue
-    xr, yr = np.asarray(curr == "2026").nonzero()
-    sm(f"{xr[0] - dx},{yr[0] - dy}")
+    xr, yr = np.argwhere(curr == "2026")[0]
+    sm(f"{xr - dx},{yr - dy}")
     break

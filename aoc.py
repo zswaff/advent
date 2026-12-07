@@ -19,7 +19,7 @@ from assembly import *
 from search import *
 from web import *
 
-__PATTERN_VARIABLE_INFO = {"": (".", lambda x: x), "i": (r"-?\d", int)}
+__PATTERN_VARIABLE_INFO = {"": (".+", lambda x: x), "i": (r"[-+]?\d+", int)}
 
 
 math_e = e
@@ -40,7 +40,7 @@ def __make_regex_from_pattern(pattern: str, plain=False) -> str:
     for key, literal in segs[1:]:
         rc, fn = __PATTERN_VARIABLE_INFO[key]
         fns.append(fn)
-        res += f"{'' if plain else '('}{rc}*?{'' if plain else ')'}{re.escape(literal)}"
+        res += f"{'' if plain else '('}{rc}?{'' if plain else ')'}{re.escape(literal)}"
     if not plain:
         res += "$"
     return res, fns
